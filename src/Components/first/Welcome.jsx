@@ -50,7 +50,7 @@ return (
       </p>
 
       <button
-        onClick={() => navigate("/login")}
+        onClick={() => navigate("/Register")}
         style={{
           backgroundColor: "black",
           color: "#ffffff",

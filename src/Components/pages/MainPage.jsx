@@ -6,6 +6,12 @@ export default function MainPage() {
   const navigate = useNavigate(); // ✅ INSIDE component
 
   return (
+    <div style={containerStyle}>
+    {/* Header */}
+    <div style={mainTitle}>
+      <h1 style={mainTitleStyle}>Welcome to Your Style Dashboard</h1>
+    </div>
+   
     <div style={pageStyle}>
       {/* Heading */}
       <h1 style={titleStyle}>Choose what you want</h1>
@@ -35,13 +41,32 @@ export default function MainPage() {
         </div>
       </div>
     </div>
+     </div>
   );
 }
+const containerStyle = {
+  minHeight: "100vh",
+  display: "flex",
+  flexDirection: "column",
+};
 
+const mainTitle = {
+  backgroundColor: "black",
+  padding: "30px 0px",
+  marginBottom: "0px",
+  textAlign: "center",
+};
 
+const mainTitleStyle = {
+  color: "white",
+  fontSize: "30px",
+  fontWeight: "600",
+
+  // marginBottom: "10px",
+};
 
 const pageStyle = {
-  minHeight: "100vh",
+  flex: "1",
   background: "#eeeeee",
   display: "flex",
   flexDirection: "column",
